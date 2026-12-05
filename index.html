@@ -416,7 +416,7 @@ const pct=frac/(ROAD.length-1);
 setTimeout(()=>{const f=$('#roadFill');if(matchMedia('(max-width:760px)').matches)f.style.height=`calc((100% - 40px) * ${pct})`;else f.style.width=`calc(80% * ${pct})`},300);
 
 /* interest form: paste the Google Form link into FORM_URL; the button links to it from December 1 */
-const FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLScWfkAizvAltmR5Bg8hClDNaaD4On-TvfAwlEkrmeH20QS7iA/viewform';
+const FORM_URL='https://forms.gle/dVkzFfnHpGKZnhKz8';
 (function(){const b=$('#ctaBtn'),n=$('#ctaNote'),open=P('2026-12-01');
   if(FORM_URL&&today>=open){b.href=FORM_URL;b.target='_blank';b.rel='noopener';n.textContent='The form opens in a new tab.'}
   else if(today>=open){n.textContent='The form link will be posted here soon.'}
