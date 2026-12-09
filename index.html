@@ -223,6 +223,17 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .form-status.open{background:#e7f6f1;border-color:var(--teal);color:#00513f}
 
 /* team */
+.mentors{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:1.1rem;max-width:1040px;margin:0 auto}
+.mentor{background:#fff;border:1px solid var(--line);border-top:4px solid var(--c,var(--c-pear));border-radius:14px;padding:1.2rem 1.25rem;box-shadow:0 6px 20px rgba(24,60,45,.06);display:grid;gap:.7rem}
+.mentor .top{display:flex;gap:.9rem;align-items:center}
+.mentor .top img{width:84px;height:84px;border-radius:50%;object-fit:cover;flex:none;border:3px solid var(--c,var(--c-pear))}
+.mentor .top b{display:block;font-size:1.02rem;color:var(--ink);line-height:1.3}
+.mentor .top small{display:block;color:var(--muted);font-size:.84rem;line-height:1.4}
+.mentor .top a{font:600 .76rem var(--f-head);color:var(--teal);text-decoration:none}
+.mentor .top a:hover{text-decoration:underline}
+.mentor h4{font:700 .72rem var(--f-head);letter-spacing:1.2px;text-transform:uppercase;color:var(--teal);margin:0 0 .25rem}
+.mentor p{margin:0;font-size:.9rem;line-height:1.55;color:var(--ink)}
+@media (max-width:520px){.mentors{grid-template-columns:1fr}}
 .grp{text-align:center;font:700 .74rem var(--f-head);letter-spacing:1.6px;text-transform:uppercase;color:var(--teal);margin:1.4rem 0 .8rem}
 .team{display:flex;flex-wrap:wrap;justify-content:center;gap:1.4rem 1.2rem;max-width:1000px;margin:0 auto}
 .member{text-align:center;width:200px}
@@ -260,7 +271,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
 <nav class="vb-nav" aria-label="Sections"><div class="container inner">
   <a class="brand grad-text" href="#top">Biomedical AI Together</a>
   <div class="links">
-    <a href="#how">How it works</a><a href="#program">Program</a><a href="#circles">Circles</a><a href="#road">Timeline</a><a href="#join">Join</a><a href="#team">Organizers</a><a href="#faq">Questions</a>
+    <a href="#how">How it works</a><a href="#program">Program</a><a href="#circles">Circles</a><a href="#mentors">Mentors</a><a href="#road">Timeline</a><a href="#join">Join</a><a href="#team">Organizers</a><a href="#faq">Questions</a>
   </div>
 </div></nav>
 
@@ -328,7 +339,17 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
 </div></section>
 
-<section class="section is-tint" id="road"><div class="container reveal">
+<section class="section is-tint" id="mentors"><div class="container reveal">
+  <div class="sec-head"><span class="sec-kicker">Faculty mentors</span><h2>Meet the mentors</h2><p>Each faculty mentor leads one circle. Here is what they work on.</p></div>
+  <div class="mentors">
+    <div class="mentor" style="--c:var(--c-pat)"><div class="top"><img src="people/shariful.jpg" alt="Sheikh Mohammed Shariful Islam"><div><b>Sheikh Mohammed Shariful Islam</b><small>Professor, Department of Nutritional Sciences, Texas Tech University</small><a href="https://www.depts.ttu.edu/hs/ns/Shariful.php" target="_blank" rel="noopener">TTU profile &rarr;</a></div></div><div><h4>Research interests</h4><p>Digital health, medical AI, wearable technology, and cardiovascular and metabolic disease.</p></div><div><h4>Current research</h4><p>Dr. Islam develops AI tools for the <b>early detection, risk prediction, and personalized management of chronic diseases</b>, mainly cardiovascular and metabolic conditions. His group combines data from <b>wearables, imaging, speech, and electronic health records</b>. Current projects include AI-based digital biomarkers for finding disease before symptoms appear, just-in-time adaptive interventions for nutrition and lifestyle, <b>federated learning and large language models</b> for personalized care, and population health models that inform health policy. He has more than 20 years of experience in clinical medicine, public health, and AI.</p></div></div>
+    <div class="mentor" style="--c:var(--c-mol)"><div class="top"><img src="people/tauhidul.jpg" alt="Md Tauhidul Islam"><div><b>Md Tauhidul Islam</b><small>Assistant Professor of Radiation Oncology (Medical Physics), Stanford University</small><a href="https://profiles.stanford.edu/md-tauhidul-islam" target="_blank" rel="noopener">Stanford profile &rarr;</a></div></div><div><h4>Research interests</h4><p>Biomedical imaging, high-dimensional omics data, multimodal learning, and interpretable AI for cancer and neurological disease.</p></div><div><h4>Current research</h4><p>Dr. Islam leads the Islam Lab, which builds <b>efficient and reliable AI methods for biomedical images and molecular data</b> to support diagnosis, prognosis, and treatment selection. One line of work turns tabular omics data into <b>image-like maps</b> (for example, TabMap), so that convolutional networks can learn how features relate to each other. Other projects <b>combine imaging and molecular measurements</b>, estimate uncertainty, and test models across cohorts and institutions. The lab releases its code and benchmark datasets for others to use.</p></div></div>
+    <div class="mentor" style="--c:var(--c-img)"><div class="top"><img src="people/rahman.jpg" alt="Md Mostafijur Rahman"><div><b>Md Mostafijur Rahman</b><small>Assistant Professor of Electrical and Computer Engineering, Texas Tech University</small><a href="https://mostafij-rahman.github.io/" target="_blank" rel="noopener">Homepage &rarr;</a></div></div><div><h4>Research interests</h4><p>Efficient and edge AI, trustworthy AI, medical image analysis, and multimodal digital biomarkers.</p></div><div><h4>Current research</h4><p>Dr. Rahman designs computer vision and machine learning methods that <b>stay reliable with limited data, labels, and computing</b>, and he validates them with clinicians on patient data. His recent work covers <b>efficient 3D medical image segmentation</b>, label-efficient segmentation, and training-free dataset pruning. His group also builds <b>multimodal models that combine imaging, clinical, omics, and neural data</b> for early detection of heart disease, cancer, and brain disorders. He earned his Ph.D. at The University of Texas at Austin and was a research intern at GE HealthCare, NIH, and Bosch AI.</p></div></div>
+    <div class="mentor" style="--c:var(--c-cel)"><div class="top"><img src="people/sarkar.jpg" alt="Anwesha Sarkar"><div><b>Anwesha Sarkar</b><small>Assistant Professor of Electrical and Computer Engineering, Iowa State University</small><a href="https://sites.google.com/iastate.edu/bacm-lab/home" target="_blank" rel="noopener">Lab site &rarr;</a></div></div><div><h4>Research interests</h4><p>Single-molecule biophysics, atomic force microscopy (AFM), protein-protein interactions, biosensors, and machine learning for microscopy.</p></div><div><h4>Current research</h4><p>Dr. Sarkar leads a lab that uses <b>atomic force microscopy to image and measure the mechanical properties</b> of proteins, DNA, RNA, and live plant and animal cells. The lab measures <b>single-molecule interaction forces on live cells</b> and uses them to compare drug delivery carriers that target specific receptors. Current work adds <b>machine learning to microscopy analysis</b>: faster force-curve analysis, artifact removal in AFM images, 3D reconstruction of protein complexes from multi-view AFM images, and vision-language models for few-shot cell detection in optical microscopy.</p></div></div>
+  </div>
+</div></section>
+
+<section class="section" id="road"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">Timeline · updated daily</span><h2>Where we are today</h2><p>Select a step to see its details.</p></div>
   <div class="road-card">
     <div class="road" id="roadEl"><div class="rail"></div><div class="fill" id="roadFill"></div></div>
@@ -336,7 +357,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
 </div></section>
 
-<section class="section" id="join"><div class="container reveal">
+<section class="section is-tint" id="join"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">Join</span><h2>Who can take part</h2></div>
   <div class="two">
     <div class="cc"><span class="id">WHO</span><h3>Anyone new to biomedical AI</h3><ul>
@@ -351,7 +372,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
 </div></section>
 
-<section class="section is-tint" id="team"><div class="container reveal">
+<section class="section" id="team"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">People</span><h2>Organizers</h2><p>All organizers plan to attend in person. We will invite two to four more mentors from clinical practice and industry.</p></div>
   <p class="grp">Faculty mentors</p>
   <div class="team">
@@ -368,7 +389,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
 </div></section>
 
-<section class="section" id="faq"><div class="container reveal">
+<section class="section is-tint" id="faq"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">Questions</span><h2>Frequently asked questions</h2></div>
   <div class="faq">
     <details><summary>When will the workshop take place?</summary><p>The workshop will take place on one afternoon during AAAI-27, February 16 to 23, 2027, in Montréal. We will post the date, time, and room number after AAAI sets the schedule.</p></details>
