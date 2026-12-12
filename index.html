@@ -147,12 +147,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   background:linear-gradient(90deg,var(--c-pat),var(--c-mol) 45%,var(--c-pear) 80%) 0/var(--p,0%) 100% no-repeat,#e6eee6}
 .scrub::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--navy);box-shadow:0 2px 6px rgba(24,60,45,.3)}
 .scrub::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid var(--navy)}
-.phases{display:grid;grid-template-columns:minmax(182px,35fr) minmax(188px,40fr) minmax(228px,75fr) minmax(100px,30fr);gap:8px;margin-bottom:8px}
+.phases{display:grid;grid-template-columns:minmax(182px,35fr) minmax(188px,40fr) minmax(310px,80fr) minmax(90px,25fr);gap:8px;margin-bottom:8px}
 .phases div{display:flex;align-items:center;gap:.4rem;font:700 .7rem var(--f-head);letter-spacing:1.3px;text-transform:uppercase;color:var(--muted);transition:color .3s}
 .phases div::after{content:"";flex:1;height:2px;border-radius:2px;background:#e2ebe2;transition:background .3s}
 .phases div.on{color:var(--navy)}
 .phases div.on::after{background:var(--navy)}
-.pbar{display:grid;grid-template-columns:minmax(84px,15fr) minmax(90px,20fr) minmax(110px,30fr) minmax(70px,10fr) minmax(120px,45fr) minmax(100px,30fr) minmax(100px,30fr);gap:8px}
+.pbar{display:grid;grid-template-columns:minmax(84px,15fr) minmax(90px,20fr) minmax(110px,30fr) minmax(70px,10fr) minmax(84px,15fr) minmax(120px,45fr) minmax(90px,20fr) minmax(90px,25fr);gap:8px}
 .blk{position:relative;border:1.5px solid color-mix(in srgb,var(--c) 60%,#fff);border-radius:14px;min-height:96px;padding:.6rem .6rem .55rem;font:700 .84rem/1.2 var(--f-head);color:var(--navy);
   background:color-mix(in srgb,var(--c) 22%,#fff);cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:.3rem;min-width:0;overflow:hidden;transition:transform .25s,box-shadow .25s,background .25s}
 .blk:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(24,60,45,.10)}
@@ -390,7 +390,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   <div class="cc" style="max-width:1040px;margin:1rem auto 0"><span class="id" style="background:var(--c-img)">DETAILS</span><ul>
       <li>Use the AAAI-27 author kit. Page limits do not include references.</li>
       <li>Review is double-blind, so remove author names and identifying details from your submission.</li>
-      <li>The organizers review all submissions. Authors of accepted papers present their work at the workshop.</li>
+      <li>The organizers review all submissions. Authors of accepted papers give a short talk at the workshop.</li>
       <li>Papers are non-archival, so you can submit the same work elsewhere.</li>
       <li>Deadline: January 8, 2027. Decisions: January 22, 2027. Camera-ready: February 2, 2027. All times are Anywhere on Earth.</li>
       <li>We will post the submission link on this page.</li></ul></div>
@@ -493,9 +493,10 @@ const PROG=[
  {s:15,e:35,n:'Two talks',c:'#99DDFF',ic:'mic',ph:0,o:['Shared terms'],t:'Two mentors who work across medicine, biology and AI will give short talks that define the terms used in the rest of the program.'},
  {s:35,e:65,n:'Mentoring circles',c:'#44BB99',ic:'people',ph:1,o:['Next-step plan'],t:'Participants will meet in small groups by data type (patients, molecules, imaging and cells), and an organizer who works with that data will lead each group.'},
  {s:65,e:75,n:'Break',c:'#DDDDDD',ic:'pause',ph:1,o:['Contacts'],t:'During a ten-minute break, participants can meet members of the other circles.'},
- {s:75,e:120,n:'Collaboration clinic',c:'#77AADD',ic:'tool',ph:2,o:['One-page project concept'],t:'Teams will draft a project concept with mentors in Google Colab notebooks on open data, covering data access, patient-level splits, evaluation across institutions and limited computing.'},
- {s:120,e:150,n:'Group reports',c:'#EEDD88',ic:'board',ph:2,o:['Feasibility feedback'],t:'Each team will present its concept and receive feedback on feasibility from mentors and peers.'},
- {s:150,e:180,n:'Roundtable',c:'#BBCC33',ic:'chat',ph:3,o:['Community actions','Opt-in contacts'],t:'Participants and organizers will discuss actions for the community and agree on who follows up on each one. In the last five minutes, organizers will collect anonymous feedback and opt-in contact details for follow-up.'}
+ {s:75,e:90,n:'Paper talks',c:'#FFAABB',ic:'mic',ph:2,o:['Project ideas'],t:'Authors of accepted tiny papers and short project proposals will give short talks. Their ideas feed into the collaboration clinic that follows.'},
+ {s:90,e:135,n:'Collaboration clinic',c:'#77AADD',ic:'tool',ph:2,o:['One-page project concept'],t:'Teams will draft a project concept with mentors in Google Colab notebooks on open data, covering data access, patient-level splits, evaluation across institutions and limited computing.'},
+ {s:135,e:155,n:'Group reports',c:'#EEDD88',ic:'board',ph:2,o:['Feasibility feedback'],t:'Each team will present its concept and receive feedback on feasibility from mentors and peers.'},
+ {s:155,e:180,n:'Roundtable',c:'#BBCC33',ic:'chat',ph:3,o:['Community actions','Opt-in contacts'],t:'Participants and organizers will discuss actions for the community and agree on who follows up on each one. In the last five minutes, organizers will collect anonymous feedback and opt-in contact details for follow-up.'}
 ];
 const PH=['Orient','Mentor','Build','Commit'];
 const OUTS=PROG.flatMap((p,i)=>p.o.map(o=>[o,i]));
