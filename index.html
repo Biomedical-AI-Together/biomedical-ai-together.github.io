@@ -109,8 +109,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* road to Montréal flow chart */
 .road-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.1rem 1.1rem;max-width:1040px;margin:0 auto;box-shadow:0 6px 20px rgba(24,60,45,.06)}
-.road{position:relative;display:grid;grid-template-columns:repeat(5,1fr)}
-.road .rail,.road .fill{position:absolute;left:10%;right:10%;top:24px;height:6px;border-radius:6px;background:#e2ebe2}
+.road{position:relative;display:grid;grid-template-columns:repeat(7,1fr)}
+.road .rail,.road .fill{position:absolute;left:7.143%;right:7.143%;top:24px;height:6px;border-radius:6px;background:#e2ebe2}
 .road .fill{right:auto;width:0;background:var(--grad);transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
 .step{position:relative;display:grid;justify-items:center;text-align:center;gap:.3rem;padding:0 4px;cursor:pointer;background:none;border:0;color:inherit;font:inherit}
 .node{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#fff;border:3px solid #cbd9cc;font:700 .85rem var(--f-head);color:var(--muted);z-index:1;transition:transform .2s}
@@ -276,7 +276,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
 <nav class="vb-nav" aria-label="Sections"><div class="container inner">
   <a class="brand grad-text" href="#top">Biomedical AI Together</a>
   <div class="links">
-    <a href="#how">How it works</a><a href="#program">Program</a><a href="#circles">Circles</a><a href="#mentors">Mentors</a><a href="#road">Timeline</a><a href="#join">Join</a><a href="#team">Organizers</a><a href="#faq">Questions</a>
+    <a href="#how">How it works</a><a href="#program">Program</a><a href="#circles">Circles</a><a href="#mentors">Mentors</a><a href="#road">Timeline</a><a href="#join">Join</a><a href="#papers">Papers</a><a href="#team">Organizers</a><a href="#faq">Questions</a>
   </div>
 </div></nav>
 
@@ -368,7 +368,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   <div class="two">
     <div class="cc"><span class="id">WHO</span><h3>Anyone new to biomedical AI</h3><ul>
       <li>Students, postdoctoral researchers, early-career academics, industry practitioners and biomedical collaborators.</li>
-      <li>You do not need a paper, an affiliation or a publication record.</li>
+      <li>You do not need an affiliation or a publication record, and a paper is optional.</li>
       <li>You need a laptop. You do not need a graphics processing unit (GPU), because the notebooks run on free Google Colab.</li></ul></div>
     <div class="cc"><span class="id">HOW</span><h3>Fill in the interest form</h3><ul>
       <li>The form asks for an optional short note (up to 150 words) about your interest.</li>
@@ -378,7 +378,24 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
 </div></section>
 
-<section class="section" id="team"><div class="container reveal">
+<section class="section" id="papers"><div class="container reveal">
+  <div class="sec-head"><span class="sec-kicker">Call for papers</span><h2>Share a result or a project idea</h2><p>Papers are optional. We invite two kinds of submissions.</p></div>
+  <div class="two">
+    <div class="cc"><span class="id">UP TO 2 PAGES</span><h3>Tiny paper</h3><ul>
+      <li>A short result, a dataset or tool, a negative finding, or a lesson from working across medicine, biology and AI.</li></ul></div>
+    <div class="cc"><span class="id" style="background:var(--c-mol)">UP TO 4 PAGES</span><h3>Short project proposal</h3><ul>
+      <li>A project idea that needs data, mentors or collaborators.</li>
+      <li>State the question, the planned data and how you will evaluate the work.</li></ul></div>
+  </div>
+  <div class="cc" style="max-width:1040px;margin:1rem auto 0"><span class="id" style="background:var(--c-img)">DETAILS</span><ul>
+      <li>Use the AAAI-27 author kit. Page limits do not include references.</li>
+      <li>The organizers review all submissions. Authors of accepted papers present their work at the workshop.</li>
+      <li>Papers are non-archival, so you can submit the same work elsewhere.</li>
+      <li>Deadline: January 8, 2027. Decisions: January 22, 2027. Camera-ready: February 2, 2027. All times are Anywhere on Earth.</li>
+      <li>We will post the submission link on this page.</li></ul></div>
+</div></section>
+
+<section class="section is-tint" id="team"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">People</span><h2>Organizers</h2><p>All organizers plan to attend in person. We will invite two to four more mentors from clinical practice and industry.</p></div>
   <p class="grp">Faculty mentors</p>
   <div class="team">
@@ -397,11 +414,12 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
 </div></section>
 
-<section class="section is-tint" id="faq"><div class="container reveal">
+<section class="section" id="faq"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">Questions</span><h2>Frequently asked questions</h2></div>
   <div class="faq">
     <details><summary>When will the workshop take place?</summary><p>The workshop will take place on one afternoon during AAAI-27, February 16 to 23, 2027, in Montréal. We will post the date, time, and room number after AAAI sets the schedule.</p></details>
     <details><summary>Do I need to register for AAAI-27?</summary><p>Conference access follows AAAI registration policies. Expressing interest in the workshop does not require a paper at AAAI-27.</p></details>
+    <details><summary>Do I need a paper to take part?</summary><p>No. Papers are optional. You can join with only the interest form, or also submit a 2-page tiny paper or a 4-page short project proposal by January 8, 2027.</p></details>
     <details><summary>Will you use patient data?</summary><p>The workshop will not collect or process patient data, and every exercise will use synthetic or open data.</p></details>
     <details><summary>How is the session made accessible?</summary><p>Facilitators will explain specialist terms and accept both written and spoken contributions. You can add accessibility requests on the interest form.</p></details>
   </div>
@@ -424,9 +442,11 @@ const days=a=>Math.round((a-today)/864e5);
 
 /* ---------- road (proposal §5) ---------- */
 const ROAD=[
- {d:'2026-12-01',e:'2027-01-08',l:'Interest form opens',t:'The interest form will open, and we will invite two to four more mentors from clinical practice and industry.'},
- {d:'2027-01-08',e:'2027-01-14',l:'First round closes',t:'The first round of the interest form will close on January 8. Any remaining places will go to registered attendees on site.'},
+ {d:'2026-12-01',e:'2027-01-08',l:'Interest form opens',t:'The interest form opened on December 1. We are also inviting two to four more mentors from clinical practice and industry.'},
+ {d:'2027-01-08',e:'2027-01-14',l:'Paper deadline',t:'Tiny papers and short project proposals are due on January 8 (Anywhere on Earth). The first round of the interest form also closes that day, and any remaining places will go to registered attendees on site.'},
  {d:'2027-01-15',e:'2027-02-04',l:'Circles assigned',t:'Organizers will notify participants and assign each participant to a mentoring circle by January 15.'},
+ {d:'2027-01-22',e:'2027-02-01',l:'Paper decisions',t:'Authors will receive decisions on their papers by January 22.'},
+ {d:'2027-02-02',e:'2027-02-04',l:'Camera-ready due',t:'Final versions of accepted papers are due on February 2 (Anywhere on Earth). We will post them on this website before the workshop.'},
  {d:'2027-02-05',e:'2027-02-15',l:'Materials sent',t:'Organizers will distribute the Google Colab notebooks and other materials in readable, high-contrast formats, and finalize groups by February 5.'},
  {d:'2027-02-16',e:'2027-02-23',l:'Workshop in Montréal',t:'The three-hour workshop will take place on one afternoon during AAAI-27, February 16 to 23, in Montréal.'}
 ];
@@ -444,7 +464,7 @@ let k=0;ROAD.forEach((r,i)=>{if(today>=P(r.d))k=i});
 let frac=k;if(k<ROAD.length-1){const a=P(ROAD[k].d),b=P(ROAD[k+1].d);frac=k+Math.min(1,Math.max(0,(today-a)/(b-a)))}
 if(today<P(ROAD[0].d))frac=0;
 const pct=frac/(ROAD.length-1);
-setTimeout(()=>{const f=$('#roadFill');if(matchMedia('(max-width:760px)').matches)f.style.height=`calc((100% - 40px) * ${pct})`;else f.style.width=`calc(80% * ${pct})`},300);
+setTimeout(()=>{const f=$('#roadFill');if(matchMedia('(max-width:760px)').matches)f.style.height=`calc((100% - 40px) * ${pct})`;else f.style.width=`calc(85.714% * ${pct})`},300);
 
 /* interest form: paste the Google Form link into FORM_URL; the button links to it from December 1 */
 const FORM_URL='https://forms.gle/dVkzFfnHpGKZnhKz8';
