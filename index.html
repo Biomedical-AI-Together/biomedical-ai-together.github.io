@@ -147,12 +147,12 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
   background:linear-gradient(90deg,var(--c-pat),var(--c-mol) 45%,var(--c-pear) 80%) 0/var(--p,0%) 100% no-repeat,#e6eee6}
 .scrub::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--navy);box-shadow:0 2px 6px rgba(24,60,45,.3)}
 .scrub::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid var(--navy)}
-.phases{display:grid;grid-template-columns:minmax(202px,65fr) minmax(202px,65fr) minmax(130px,85fr) minmax(150px,25fr);gap:8px;margin-bottom:8px}
+.phases{display:grid;grid-template-columns:minmax(202px,60fr) minmax(110px,35fr) minmax(130px,60fr) minmax(150px,25fr);gap:8px;margin-bottom:8px}
 .phases div{display:flex;align-items:center;gap:.4rem;font:700 .7rem var(--f-head);letter-spacing:1.3px;text-transform:uppercase;color:var(--muted);transition:color .3s}
 .phases div::after{content:"";flex:1;height:2px;border-radius:2px;background:#e2ebe2;transition:background .3s}
 .phases div.on{color:var(--navy)}
 .phases div.on::after{background:var(--navy)}
-.pbar{display:grid;grid-template-columns:minmax(110px,50fr) minmax(84px,15fr) minmax(110px,50fr) minmax(84px,15fr) minmax(130px,85fr) minmax(150px,25fr);gap:8px}
+.pbar{display:grid;grid-template-columns:minmax(110px,50fr) minmax(84px,10fr) minmax(110px,35fr) minmax(130px,60fr) minmax(150px,25fr);gap:8px}
 .blk{position:relative;border:1.5px solid color-mix(in srgb,var(--c) 60%,#fff);border-radius:14px;min-height:96px;padding:.6rem .6rem .55rem;font:700 .84rem/1.2 var(--f-head);color:var(--navy);
   background:color-mix(in srgb,var(--c) 22%,#fff);cursor:pointer;text-align:left;display:flex;flex-direction:column;gap:.3rem;min-width:0;overflow:hidden;transition:transform .25s,box-shadow .25s,background .25s}
 .blk:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(24,60,45,.10)}
@@ -296,11 +296,11 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
   <h1 class="publication-title"><span class="grad-text">Biomedical AI Together</span></h1>
   <p class="subtitle">Mentoring and Collaboration Across Disciplines</p>
-  <p class="tagline">A four-hour workshop at the AAAI Conference on Artificial Intelligence (AAAI-27) for people who are new to biomedical artificial intelligence (AI). Meet mentors, join a small group, and plan a project with a team.</p>
+  <p class="tagline">A three-hour workshop at the AAAI Conference on Artificial Intelligence (AAAI-27) for people who are new to biomedical artificial intelligence (AI). Meet mentors, join a small group, and plan a project with a team.</p>
   <div class="meta">
     <span><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Montréal, Canada</span>
     <span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>February 16–23, 2027</span>
-    <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>One afternoon, four hours</span>
+    <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>One afternoon, three hours</span>
     <span><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 20c0-2.5 1-4.3 3-5"/></svg>40–60 participants</span>
   </div>
   <p class="soon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16v.5"/></svg>More details are coming soon, including the room number and the session time.</p>
@@ -321,12 +321,12 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
 
 
 <section class="section is-tint" id="program"><div class="container reveal">
-  <div class="sec-head"><span class="sec-kicker">The afternoon</span><h2>What happens in the four hours</h2><p>Press play, or select a block to read what happens in it.</p></div>
+  <div class="sec-head"><span class="sec-kicker">The afternoon</span><h2>What happens in the three hours</h2><p>Press play, or select a block to read what happens in it.</p></div>
   <div class="prog-card">
     <div class="ctl">
       <button class="play" id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" id="playIco"><path d="M7 4l13 8-13 8z"/></svg></button>
-      <span class="clock" id="clock">0:00 <small>/ 4:00</small></span>
-      <input class="scrub" type="range" id="scrub" min="0" max="239" value="0" aria-label="Minute in the program">
+      <span class="clock" id="clock">0:00 <small>/ 3:00</small></span>
+      <input class="scrub" type="range" id="scrub" min="0" max="179" value="0" aria-label="Minute in the program">
     </div>
     <div class="phases" id="phases"><div>Learn</div><div>Mentor</div><div>Build</div><div>Share</div></div>
     <div class="pbar" id="pbar"></div>
@@ -377,7 +377,8 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
       <li>Submissions should describe the research problem, methods and supporting results.</li></ul></div>
     <div class="cc"><span class="id" style="background:var(--c-mol)">CLOSING POSTER SESSION</span><h3>Selected papers</h3><ul>
       <li>Up to five selected papers will be featured in a dedicated closing poster session.</li>
-      <li>Each presenter will have five minutes to present their paper using their poster.</li></ul></div>
+      <li>Each presenter will have five minutes to present their paper using their poster.</li>
+      <li>Authors of selected papers must attend AAAI-27 in person and present their poster.</li></ul></div>
   </div>
   <div class="cc" style="max-width:1040px;margin:1rem auto 0"><span class="id" style="background:var(--c-img)">DETAILS</span><ul>
       <li>Use the AAAI-27 author kit.</li>
@@ -441,7 +442,7 @@ const ROAD=[
  {d:'2027-01-22',e:'2027-02-01',l:'Paper decisions',t:'Authors will receive decisions on their papers by January 22.'},
  {d:'2027-02-02',e:'2027-02-04',l:'Camera-ready due',t:'Final versions of accepted papers are due on February 2 (Anywhere on Earth). We will post them on this website before the workshop.'},
  {d:'2027-02-05',e:'2027-02-15',l:'Materials sent',t:'Organizers will distribute the Google Colab notebooks and other materials in readable, high-contrast formats, and finalize groups by February 5.'},
- {d:'2027-02-16',e:'2027-02-23',l:'Workshop in Montréal',t:'The four-hour workshop will take place on one afternoon during AAAI-27, February 16 to 23, in Montréal.'}
+ {d:'2027-02-16',e:'2027-02-23',l:'Workshop in Montréal',t:'The three-hour workshop will take place on one afternoon during AAAI-27, February 16 to 23, in Montréal.'}
 ];
 const stat=i=>{if(today>P(ROAD[i].e))return'done';if(today>=P(ROAD[i].d))return'now';return'next'};
 let cur=0;const road=$('#roadEl');
@@ -482,11 +483,10 @@ const IC={
  chat:'<path d="M4 5h12a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H9l-4 3v-3H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/><path d="M18 9h2a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-1v3l-3-3h-3"/>'};
 const PROG=[
  {s:0,e:50,n:'Mentor Talks',c:'#99DDFF',ic:'mic',ph:0,o:['Shared terms'],t:'Five faculty mentors will each give a 10-minute talk on their work across medicine, biology and AI, and define the terms used in the rest of the program.'},
- {s:50,e:65,n:'Coffee Break',c:'#DDDDDD',ic:'pause',ph:0,o:['Contacts'],t:'During a 15-minute coffee break, participants can meet the mentors and each other.'},
- {s:65,e:115,n:'Mentoring Circles',c:'#44BB99',ic:'people',ph:1,o:['Next-step plan'],t:'Participants will meet in small groups by data type (patients, molecules, imaging and cells), and an organizer who works with that data will lead each group.'},
- {s:115,e:130,n:'Break',c:'#DDDDDD',ic:'pause',ph:1,o:[],t:'A 15-minute break before the collaboration clinic.'},
- {s:130,e:215,n:'Collaboration Clinic',c:'#77AADD',ic:'tool',ph:2,o:['One-page project concept','Feasibility feedback'],t:'Teams will draft a project concept with mentors in Google Colab notebooks on open data, covering data access, patient-level splits, evaluation across institutions and limited computing. Mentors will give feedback on feasibility.'},
- {s:215,e:240,n:'Selected Paper Poster Presentations',c:'#EEDD88',ic:'board',ph:3,o:['Paper feedback'],t:'Authors of up to five selected full research papers will each present their paper with a poster for five minutes.'}
+ {s:50,e:60,n:'Coffee Break',c:'#DDDDDD',ic:'pause',ph:0,o:['Contacts'],t:'During a 10-minute coffee break, participants can meet the mentors and each other.'},
+ {s:60,e:95,n:'Mentoring Circles',c:'#44BB99',ic:'people',ph:1,o:['Next-step plan'],t:'Participants will meet in small groups by data type (patients, molecules, imaging and cells), and an organizer who works with that data will lead each group.'},
+ {s:95,e:155,n:'Collaboration Clinic',c:'#77AADD',ic:'tool',ph:2,o:['One-page project concept','Feasibility feedback'],t:'Teams will draft a project concept with mentors in Google Colab notebooks on open data, covering data access, patient-level splits, evaluation across institutions and limited computing. Mentors will give feedback on feasibility.'},
+ {s:155,e:180,n:'Selected Paper Poster Presentations',c:'#EEDD88',ic:'board',ph:3,o:['Paper feedback'],t:'Authors of up to five selected full research papers will each present their paper in person with a poster for five minutes.'}
 ];
 const PH=['Learn','Mentor','Build','Share'];
 const TOTAL=PROG[PROG.length-1].e,LAST=TOTAL-1;
