@@ -84,6 +84,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .btn-cta:hover .arr{transform:translateX(4px)}
 @keyframes ctaGlow{0%,100%{box-shadow:0 12px 28px rgba(45,106,79,.35),0 0 0 6px rgba(68,187,153,.18)}50%{box-shadow:0 12px 28px rgba(45,106,79,.35),0 0 0 12px rgba(68,187,153,.08)}}
 .cta-note{font-size:.9rem;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
+.btn-sec{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.8rem;border-radius:999px;font:700 1.1rem var(--f-head);color:var(--navy);text-decoration:none;background:#fff;border:2px solid var(--navy);transition:transform .2s,box-shadow .2s}
+.btn-sec:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(24,60,45,.14);text-decoration:none}
+.btn-sec svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn-sec .soon-tag{font:700 .72rem var(--f-head);letter-spacing:.6px;text-transform:uppercase;background:#fff7e6;color:#5c3d00;border:1px solid var(--sand);border-radius:999px;padding:.15rem .55rem}
 
 .tag{font:700 .7rem var(--f-head);letter-spacing:1.2px;text-transform:uppercase;color:var(--blue)}
 
@@ -307,6 +312,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   <div class="cta">
     <a class="btn-cta" id="ctaBtn" href="#join"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><span>Submit Your Expression of Interest</span><svg class="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="cta-note" id="ctaNote">The form opens on December 1, 2026.</p>
+    <div class="cta-row" style="margin-top:.35rem"><a class="btn-sec" id="paperBtn" href="#papers"><svg viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 13h6M9 17h4"/></svg><span>Submit a Paper</span><span class="soon-tag" id="paperTag">Opens soon</span></a></div>
   </div>
 </div></header>
 
@@ -467,6 +473,9 @@ const FORM_URL='https://forms.gle/dVkzFfnHpGKZnhKz8';
   if(FORM_URL&&today>=open){b.href=FORM_URL;b.target='_blank';b.rel='noopener';n.textContent='The form opens in a new tab.'}
   else if(today>=open){n.textContent='The form link will be posted here soon.'}
   else{const d=days(open);n.textContent=`The form opens on ${fmt('2026-12-01')}, in ${d} day${d===1?'':'s'}.`}})();
+/* paper submission: paste the OpenReview link into PAPER_URL to activate the hero button */
+const PAPER_URL='';
+(function(){const b=$('#paperBtn');if(!PAPER_URL)return;b.href=PAPER_URL;b.target='_blank';b.rel='noopener';$('#paperTag').remove()})();
 /* form status */
 (function(){const o=P('2026-12-01'),c=P('2027-01-08'),el=$('#formStatus');
   if(today<o){const n=days(o);el.innerHTML=`<b>The form opens on ${fmt('2026-12-01')}</b>, in ${n} day${n===1?'':'s'}. The form link will appear here.`}
