@@ -383,10 +383,10 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
     <div class="cc"><span class="id">TWO PAPER TYPES</span><h3>What to submit</h3><ul>
       <li><b>Tiny papers (up to 2 pages)</b> present one focused idea, early result, dataset, tool or negative finding.</li>
       <li><b>Short papers (up to 4 pages)</b> describe a research problem, the methods and supporting results.</li></ul></div>
-    <div class="cc"><span class="id" style="background:var(--c-mol)">CLOSING POSTER SESSION</span><h3>Top five papers</h3><ul>
-      <li>The top five accepted papers, tiny or short, will be presented in the closing poster session.</li>
-      <li>Each presenter will have five minutes to present their paper using their poster.</li>
-      <li>Authors of these five papers must attend AAAI-27 in person and present their poster.</li>
+    <div class="cc"><span class="id" style="background:var(--c-mol)">CLOSING TALKS</span><h3>Top five papers</h3><ul>
+      <li>The top five accepted papers, tiny or short, will be presented as talks in the closing session.</li>
+      <li>Each presenter will give a five-minute talk.</li>
+      <li>Authors of these five papers must attend AAAI-27 and give their talk in person.</li>
       <li><b>This website will list the title and full author list of every accepted paper</b>, including papers outside the top five. OpenReview will show the same list.</li>
       <li>We will share a PDF only if its authors agree on the submission form.</li></ul></div>
   </div>
@@ -473,7 +473,7 @@ const PAPERS=[
  {d:'2027-01-13',e:'2027-01-26',l:'Paper decisions',t:'Authors will receive decisions on their papers by January 13.'},
  {d:'2027-01-27',e:'2027-01-31',l:'Camera-ready due',t:'Final versions of accepted papers are due on January 27 (Anywhere on Earth).'},
  {d:'2027-02-01',e:'2027-02-15',l:'Accepted papers listed',t:'This website will list the title and full author list of every accepted paper by February 1.'},
- {d:'2027-02-16',e:'2027-02-23',l:'Top five presented',t:'Authors of the top five accepted papers will present their posters in person in the closing session of the workshop, during AAAI-27, February 16 to 23.'}
+ {d:'2027-02-16',e:'2027-02-23',l:'Top five presented',t:'Authors of the top five accepted papers will give five-minute talks in person in the closing session of the workshop, during AAAI-27, February 16 to 23.'}
 ];
 function timeline(DATA,id){
 const stat=i=>{if(today>P(DATA[i].e))return'done';if(today>=P(DATA[i].d))return'now';return'next'};
@@ -520,7 +520,7 @@ const PROG=[
  {s:85,e:115,n:'Mentoring Circles',c:'#44BB99',ic:'people',ph:1,o:['Next-step plan'],t:'Participants will meet in small groups by data type (patients, molecules, imaging and cells), and an organizer who works with that data will lead each group.'},
  {s:115,e:125,n:'Break',c:'#DDDDDD',ic:'pause',ph:1,o:['Teams formed'],t:'During a 10-minute break, participants form small teams for the clinic.'},
  {s:125,e:155,n:'Collaboration Clinic',c:'#77AADD',ic:'tool',ph:2,o:['One-page project concept','Feasibility feedback'],t:'Teams will draft a one-page project concept with mentors in Google Colab notebooks on open data, covering data access, patient-level splits, evaluation across institutions and limited computing. Mentors will give feedback on feasibility.'},
- {s:155,e:180,n:'Selected Paper Poster Presentations',c:'#EEDD88',ic:'board',ph:3,o:['Paper feedback'],t:'Authors of the top five accepted papers will each present their paper in person with a poster for five minutes.'}
+ {s:155,e:180,n:'Selected Paper Talks',c:'#EEDD88',ic:'board',ph:3,o:['Paper feedback'],t:'Authors of the top five accepted papers will each give a five-minute talk in person.'}
 ];
 const PH=['Learn','Mentor','Build','Share'];
 const TOTAL=PROG[PROG.length-1].e,LAST=TOTAL-1;
