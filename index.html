@@ -114,8 +114,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 
 /* road to Montréal flow chart */
 .road-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.4rem 1.1rem 1.1rem;max-width:1040px;margin:0 auto;box-shadow:0 6px 20px rgba(24,60,45,.06)}
-.road{position:relative;display:grid;grid-template-columns:repeat(7,1fr)}
-.road .rail,.road .fill{position:absolute;left:7.143%;right:7.143%;top:24px;height:6px;border-radius:6px;background:#e2ebe2}
+.road{position:relative;display:grid;grid-template-columns:repeat(var(--n),1fr)}
+.road .rail,.road .fill{position:absolute;left:calc(50%/var(--n));right:calc(50%/var(--n));top:24px;height:6px;border-radius:6px;background:#e2ebe2}
 .road .fill{right:auto;width:0;background:var(--grad);transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
 .step{position:relative;display:grid;justify-items:center;text-align:center;gap:.3rem;padding:0 4px;cursor:pointer;background:none;border:0;color:inherit;font:inherit}
 .node{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#fff;border:3px solid #cbd9cc;font:700 .85rem var(--f-head);color:var(--muted);z-index:1;transition:transform .2s}
@@ -281,7 +281,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
 <nav class="vb-nav" aria-label="Sections"><div class="container inner">
   <a class="brand grad-text" href="#top">Biomedical AI Together</a>
   <div class="links">
-    <a href="#how">How it works</a><a href="#program">Program</a><a href="#mentors">Mentors</a><a href="#road">Timeline</a><a href="#join">Join</a><a href="#papers">Papers</a><a href="#team">Organizers</a><a href="#faq">Questions</a>
+    <a href="#how">How it works</a><a href="#program">Program</a><a href="#mentors">Mentors</a><a href="#road">Timeline</a><a href="#join">Join</a><a href="#papers">Papers</a><a href="#paper-dates">Paper dates</a><a href="#team">Organizers</a><a href="#faq">Questions</a>
   </div>
 </div></nav>
 
@@ -352,9 +352,9 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
 </div></section>
 
 <section class="section is-tint" id="road"><div class="container reveal">
-  <div class="sec-head"><span class="sec-kicker">Timeline · updated daily</span><h2>Where we are today</h2><p>Select a step to see its details.</p></div>
+  <div class="sec-head"><span class="sec-kicker">Workshop timeline · updated daily</span><h2>Where we are today</h2><p>Select a step to see its details.</p></div>
   <div class="road-card">
-    <div class="road" id="roadEl"><div class="rail"></div><div class="fill" id="roadFill"></div></div>
+    <div class="road" id="roadEl" style="--n:5"><div class="rail"></div><div class="fill" id="roadFill"></div></div>
     <div class="road-detail" id="roadDetail" aria-live="polite"></div>
   </div>
 </div></section>
@@ -401,11 +401,18 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
       <li>Review is double-blind, so remove author names and identifying details from your submission.</li>
       <li>The organizers review all submissions.</li>
       <li>The workshop is non-archival and has no proceedings, so you can submit the same work elsewhere.</li>
-      <li>Deadline: January 8, 2027. Decisions: January 13, 2027. Camera-ready: January 27, 2027. All times are Anywhere on Earth.</li>
       </ul></div>
 </div></section>
 
-<section class="section" id="team"><div class="container reveal">
+<section class="section" id="paper-dates"><div class="container reveal">
+  <div class="sec-head"><span class="sec-kicker">Paper timeline · updated daily</span><h2>Important dates for papers</h2><p>All deadlines are Anywhere on Earth. Select a step to see its details.</p></div>
+  <div class="road-card">
+    <div class="road" id="paperEl" style="--n:6"><div class="rail"></div><div class="fill" id="paperFill"></div></div>
+    <div class="road-detail" id="paperDetail" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="section is-tint" id="team"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">People</span><h2>Organizers</h2><p>All organizers plan to attend in person. We will invite two to four more mentors from clinical practice and industry.</p></div>
   <p class="grp">Faculty mentors</p>
   <div class="team">
@@ -424,7 +431,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   </div>
 </div></section>
 
-<section class="section is-tint" id="faq"><div class="container reveal">
+<section class="section" id="faq"><div class="container reveal">
   <div class="sec-head"><span class="sec-kicker">Questions</span><h2>Frequently asked questions</h2></div>
   <div class="faq">
     <details><summary>When will the workshop take place?</summary><p>The workshop will take place on one afternoon during AAAI-27, February 16 to 23, 2027, in Montréal. We will post the date, time, and room number after AAAI sets the schedule.</p></details>
@@ -453,29 +460,37 @@ const days=a=>Math.round((a-today)/864e5);
 /* ---------- road (proposal §5) ---------- */
 const ROAD=[
  {d:'2026-12-01',e:'2027-01-07',l:'Interest form opens',t:'The interest form opened on December 1. We are also inviting two to four more mentors from clinical practice and industry.'},
- {d:'2027-01-08',e:'2027-01-12',l:'Paper deadline',t:'Tiny papers (2 pages) and short papers (4 pages) are due on January 8 (Anywhere on Earth). The first round of the interest form also closes that day, and any remaining places will go to registered attendees on site.'},
- {d:'2027-01-13',e:'2027-01-14',l:'Paper decisions',t:'Authors will receive decisions on their papers by January 13.'},
- {d:'2027-01-15',e:'2027-01-26',l:'Circles assigned',t:'Organizers will notify participants and assign each participant to a mentoring circle by January 15.'},
- {d:'2027-01-27',e:'2027-02-04',l:'Camera-ready due',t:'Final versions of accepted papers are due on January 27 (Anywhere on Earth). This website will list the title and full author list of every accepted paper by February 1.'},
+ {d:'2027-01-08',e:'2027-01-14',l:'First round closes',t:'The first round of the interest form closes on January 8. Any remaining places will go to registered attendees on site.'},
+ {d:'2027-01-15',e:'2027-02-04',l:'Circles assigned',t:'Organizers will notify participants and assign each participant to a mentoring circle by January 15.'},
  {d:'2027-02-05',e:'2027-02-15',l:'Materials sent',t:'Organizers will distribute the Google Colab notebooks and other materials in readable, high-contrast formats, and finalize groups by February 5.'},
  {d:'2027-02-16',e:'2027-02-23',l:'Workshop in Montréal',t:'The three-hour workshop will take place on one afternoon during AAAI-27, February 16 to 23, in Montréal.'}
 ];
-const stat=i=>{if(today>P(ROAD[i].e))return'done';if(today>=P(ROAD[i].d))return'now';return'next'};
-let cur=0;const road=$('#roadEl');
-ROAD.forEach((r,i)=>{const s=stat(i);if(s!=='next')cur=i;
+const PAPERS=[
+ {d:'2026-12-15',e:'2027-01-07',l:'Submissions open',t:'Authors can submit tiny papers (2 pages) and short papers (4 pages) on OpenReview from December 15.'},
+ {d:'2027-01-08',e:'2027-01-12',l:'Paper deadline',t:'Tiny and short papers are due on January 8 (Anywhere on Earth).'},
+ {d:'2027-01-13',e:'2027-01-26',l:'Paper decisions',t:'Authors will receive decisions on their papers by January 13.'},
+ {d:'2027-01-27',e:'2027-01-31',l:'Camera-ready due',t:'Final versions of accepted papers are due on January 27 (Anywhere on Earth).'},
+ {d:'2027-02-01',e:'2027-02-15',l:'Accepted papers listed',t:'This website will list the title and full author list of every accepted paper by February 1.'},
+ {d:'2027-02-16',e:'2027-02-23',l:'Top five presented',t:'Authors of the top five accepted papers will present their posters in person in the closing session of the workshop, during AAAI-27, February 16 to 23.'}
+];
+function timeline(DATA,id){
+const stat=i=>{if(today>P(DATA[i].e))return'done';if(today>=P(DATA[i].d))return'now';return'next'};
+let cur=0;const road=$('#'+id+'El');
+DATA.forEach((r,i)=>{const s=stat(i);if(s!=='next')cur=i;
   const b=document.createElement('button');b.type='button';b.className='step '+s;
   b.innerHTML=`<span class="node">${s==='done'?'✓':i+1}</span><span class="d">${fmt(r.d)}</span><span class="l">${r.l}</span><span class="st">${s==='done'?'Done':s==='now'?'Now':'Coming up'}</span>`;
   b.onclick=()=>roadShow(i);road.appendChild(b)});
 function roadShow(i){[...road.querySelectorAll('.step')].forEach((s,j)=>s.classList.toggle('sel',j===i));
-  const r=ROAD[i],s=stat(i),n=days(P(r.d));
-  $('#roadDetail').innerHTML=`<span class="w">${fmt(r.d)} · ${s==='done'?'Completed':s==='now'?'Happening now':'In '+n+' day'+(n===1?'':'s')}</span><h3>${r.l}</h3><p>${r.t}</p>`}
+  const r=DATA[i],s=stat(i),n=days(P(r.d));
+  $('#'+id+'Detail').innerHTML=`<span class="w">${fmt(r.d)} · ${s==='done'?'Completed':s==='now'?'Happening now':'In '+n+' day'+(n===1?'':'s')}</span><h3>${r.l}</h3><p>${r.t}</p>`}
 roadShow(cur);
-let k=0;ROAD.forEach((r,i)=>{if(today>=P(r.d))k=i});
-let frac=k;if(k<ROAD.length-1){const a=P(ROAD[k].d),b=P(ROAD[k+1].d);frac=k+Math.min(1,Math.max(0,(today-a)/(b-a)))}
-if(today<P(ROAD[0].d))frac=0;
-const pct=frac/(ROAD.length-1);
-setTimeout(()=>{const f=$('#roadFill');if(matchMedia('(max-width:760px)').matches)f.style.height=`calc((100% - 40px) * ${pct})`;else f.style.width=`calc(85.714% * ${pct})`},300);
-
+let k=0;DATA.forEach((r,i)=>{if(today>=P(r.d))k=i});
+let frac=k;if(k<DATA.length-1){const a=P(DATA[k].d),b=P(DATA[k+1].d);frac=k+Math.min(1,Math.max(0,(today-a)/(b-a)))}
+if(today<P(DATA[0].d))frac=0;
+const pct=frac/(DATA.length-1);
+setTimeout(()=>{const f=$('#'+id+'Fill');if(matchMedia('(max-width:760px)').matches)f.style.height=`calc((100% - 40px) * ${pct})`;else f.style.width=`calc(${100-100/DATA.length}% * ${pct})`},300);
+}
+timeline(ROAD,'road');timeline(PAPERS,'paper');
 /* interest form: paste the Google Form link into FORM_URL; the button links to it from December 1 */
 const FORM_URL='https://forms.gle/dVkzFfnHpGKZnhKz8';
 (function(){const b=$('#ctaBtn'),n=$('#ctaNote'),open=P('2026-12-01');
