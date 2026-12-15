@@ -375,24 +375,32 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
 </div></section>
 
 <section class="section is-tint" id="papers"><div class="container reveal">
-  <div class="sec-head"><span class="sec-kicker">Call for papers</span><h2>Submit a full research paper</h2><p>Papers are optional. You can take part without one.</p></div>
-  <div class="form-status" style="max-width:1040px;margin:0 auto 1rem"><b>Submissions open soon.</b> We will post the submission link here. The deadline is January 8, 2027 (Anywhere on Earth).</div>
+  <div class="sec-head"><span class="sec-kicker">Call for papers</span><h2>Submit a tiny or short paper</h2><p>Papers are optional. You can take part without one.</p></div>
+  <div class="form-status" style="max-width:1040px;margin:0 auto 1rem"><b>Submit on OpenReview.</b> <a href="https://openreview.net/group?id=AAAI.org/2027/Workshop/BioAI_Together" target="_blank" rel="noopener">Open the submission page</a>. The deadline is January 8, 2027 (Anywhere on Earth).</div>
   <div class="two">
-    <div class="cc"><span class="id">FULL RESEARCH PAPERS</span><h3>What to submit</h3><ul>
-      <li>We invite full research papers within the scope of Biomedical AI Together: AI for clinical records, physiological signals and public health data; genomics and single-cell data; medical images; and microscopy and pathology slides.</li>
-      <li>Work that uses open data or limited computing, or that addresses the responsible use of health data, is also in scope.</li>
-      <li>Submissions should describe the research problem, methods and supporting results.</li></ul></div>
-    <div class="cc"><span class="id" style="background:var(--c-mol)">CLOSING POSTER SESSION</span><h3>Selected papers</h3><ul>
-      <li>Up to five selected papers will be featured in a dedicated closing poster session.</li>
+    <div class="cc"><span class="id">TWO PAPER TYPES</span><h3>What to submit</h3><ul>
+      <li><b>Tiny papers (up to 2 pages)</b> present one focused idea, early result, dataset, tool or negative finding.</li>
+      <li><b>Short papers (up to 4 pages)</b> describe a research problem, the methods and supporting results.</li></ul></div>
+    <div class="cc"><span class="id" style="background:var(--c-mol)">CLOSING POSTER SESSION</span><h3>Top five papers</h3><ul>
+      <li>The top five accepted papers, tiny or short, will be presented in the closing poster session.</li>
       <li>Each presenter will have five minutes to present their paper using their poster.</li>
-      <li>Authors of selected papers must attend AAAI-27 in person and present their poster.</li></ul></div>
+      <li>Authors of these five papers must attend AAAI-27 in person and present their poster.</li>
+      <li>All accepted papers will be listed on this website and on OpenReview by title and authors. We will share a PDF only if its authors agree on the submission form.</li></ul></div>
   </div>
+  <div class="cc" style="max-width:1040px;margin:1rem auto 0"><span class="id" style="background:var(--c-pat)">TOPICS</span><h3>Topics include, but are not limited to</h3><ul>
+      <li><b>Digital health and wearables:</b> early detection, risk prediction and personalized care for chronic disease using wearables, speech and health records.</li>
+      <li><b>Imaging and omics:</b> multimodal and interpretable AI that combines biomedical images with molecular data, especially for cancer and neurological disease.</li>
+      <li><b>Efficient and trustworthy AI:</b> methods that stay reliable with limited data, labels or computing, including medical image segmentation.</li>
+      <li><b>Microscopy and molecular biophysics:</b> machine learning for atomic force and optical microscopy, protein interactions and biosensors.</li>
+      <li><b>Clinical imaging and human-AI collaboration:</b> interpretable models, 3D foundation models and studies of how clinicians work with AI.</li>
+      <li><b>Open data and responsible use:</b> work with open biomedical data and on the responsible use of health data.</li></ul></div>
   <div class="cc" style="max-width:1040px;margin:1rem auto 0"><span class="id" style="background:var(--c-img)">DETAILS</span><ul>
-      <li>Use the AAAI-27 author kit.</li>
+      <li>Use the AAAI-27 author kit. Page limits exclude references.</li>
+      <li>Every author needs an OpenReview profile before submission, so please create one early.</li>
       <li>Review is double-blind, so remove author names and identifying details from your submission.</li>
       <li>The organizers review all submissions.</li>
-      <li>Papers are non-archival, so you can submit the same work elsewhere.</li>
-      <li>Deadline: January 8, 2027. Decisions: January 22, 2027. Camera-ready: February 2, 2027. All times are Anywhere on Earth.</li>
+      <li>The workshop is non-archival and has no proceedings, so you can submit the same work elsewhere.</li>
+      <li>Deadline: January 8, 2027. Decisions: January 13, 2027. Camera-ready: January 27, 2027. All times are Anywhere on Earth.</li>
       </ul></div>
 </div></section>
 
@@ -420,7 +428,7 @@ details p{margin-top:.45rem;color:#2c3b33;font-size:.93rem}
   <div class="faq">
     <details><summary>When will the workshop take place?</summary><p>The workshop will take place on one afternoon during AAAI-27, February 16 to 23, 2027, in Montréal. We will post the date, time, and room number after AAAI sets the schedule.</p></details>
     <details><summary>Do I need to register for AAAI-27?</summary><p>Conference access follows AAAI registration policies. Expressing interest in the workshop does not require a paper at AAAI-27.</p></details>
-    <details><summary>Do I need a paper to take part?</summary><p>No. Papers are optional. You can join with only the interest form, or also submit a full research paper by January 8, 2027.</p></details>
+    <details><summary>Do I need a paper to take part?</summary><p>No. Papers are optional. You can join with only the interest form, or also submit a tiny paper (2 pages) or a short paper (4 pages) by January 8, 2027.</p></details>
     <details><summary>Will you use patient data?</summary><p>The workshop will not collect or process patient data, and every exercise will use synthetic or open data.</p></details>
     <details><summary>How is the session made accessible?</summary><p>Facilitators will explain specialist terms and accept both written and spoken contributions. You can add accessibility requests on the interest form.</p></details>
   </div>
@@ -443,11 +451,11 @@ const days=a=>Math.round((a-today)/864e5);
 
 /* ---------- road (proposal §5) ---------- */
 const ROAD=[
- {d:'2026-12-01',e:'2027-01-08',l:'Interest form opens',t:'The interest form opened on December 1. We are also inviting two to four more mentors from clinical practice and industry.'},
- {d:'2027-01-08',e:'2027-01-14',l:'Paper deadline',t:'Full research papers are due on January 8 (Anywhere on Earth). The first round of the interest form also closes that day, and any remaining places will go to registered attendees on site.'},
- {d:'2027-01-15',e:'2027-02-04',l:'Circles assigned',t:'Organizers will notify participants and assign each participant to a mentoring circle by January 15.'},
- {d:'2027-01-22',e:'2027-02-01',l:'Paper decisions',t:'Authors will receive decisions on their papers by January 22.'},
- {d:'2027-02-02',e:'2027-02-04',l:'Camera-ready due',t:'Final versions of accepted papers are due on February 2 (Anywhere on Earth). We will post them on this website before the workshop.'},
+ {d:'2026-12-01',e:'2027-01-07',l:'Interest form opens',t:'The interest form opened on December 1. We are also inviting two to four more mentors from clinical practice and industry.'},
+ {d:'2027-01-08',e:'2027-01-12',l:'Paper deadline',t:'Tiny papers (2 pages) and short papers (4 pages) are due on January 8 (Anywhere on Earth). The first round of the interest form also closes that day, and any remaining places will go to registered attendees on site.'},
+ {d:'2027-01-13',e:'2027-01-14',l:'Paper decisions',t:'Authors will receive decisions on their papers by January 13.'},
+ {d:'2027-01-15',e:'2027-01-26',l:'Circles assigned',t:'Organizers will notify participants and assign each participant to a mentoring circle by January 15.'},
+ {d:'2027-01-27',e:'2027-02-04',l:'Camera-ready due',t:'Final versions of accepted papers are due on January 27 (Anywhere on Earth). We will list all accepted papers on this website by February 1.'},
  {d:'2027-02-05',e:'2027-02-15',l:'Materials sent',t:'Organizers will distribute the Google Colab notebooks and other materials in readable, high-contrast formats, and finalize groups by February 5.'},
  {d:'2027-02-16',e:'2027-02-23',l:'Workshop in Montréal',t:'The three-hour workshop will take place on one afternoon during AAAI-27, February 16 to 23, in Montréal.'}
 ];
@@ -474,7 +482,7 @@ const FORM_URL='https://forms.gle/dVkzFfnHpGKZnhKz8';
   else if(today>=open){n.textContent='The form link will be posted here soon.'}
   else{const d=days(open);n.textContent=`The form opens on ${fmt('2026-12-01')}, in ${d} day${d===1?'':'s'}.`}})();
 /* paper submission: paste the OpenReview link into PAPER_URL to activate the hero button */
-const PAPER_URL='';
+const PAPER_URL='https://openreview.net/group?id=AAAI.org/2027/Workshop/BioAI_Together';
 (function(){const b=$('#paperBtn');if(!PAPER_URL)return;b.href=PAPER_URL;b.target='_blank';b.rel='noopener';$('#paperTag').remove()})();
 /* form status */
 (function(){const o=P('2026-12-01'),c=P('2027-01-08'),el=$('#formStatus');
@@ -497,7 +505,7 @@ const PROG=[
  {s:85,e:115,n:'Mentoring Circles',c:'#44BB99',ic:'people',ph:1,o:['Next-step plan'],t:'Participants will meet in small groups by data type (patients, molecules, imaging and cells), and an organizer who works with that data will lead each group.'},
  {s:115,e:125,n:'Break',c:'#DDDDDD',ic:'pause',ph:1,o:['Teams formed'],t:'During a 10-minute break, participants form small teams for the clinic.'},
  {s:125,e:155,n:'Collaboration Clinic',c:'#77AADD',ic:'tool',ph:2,o:['One-page project concept','Feasibility feedback'],t:'Teams will draft a one-page project concept with mentors in Google Colab notebooks on open data, covering data access, patient-level splits, evaluation across institutions and limited computing. Mentors will give feedback on feasibility.'},
- {s:155,e:180,n:'Selected Paper Poster Presentations',c:'#EEDD88',ic:'board',ph:3,o:['Paper feedback'],t:'Authors of up to five selected full research papers will each present their paper in person with a poster for five minutes.'}
+ {s:155,e:180,n:'Selected Paper Poster Presentations',c:'#EEDD88',ic:'board',ph:3,o:['Paper feedback'],t:'Authors of the top five accepted papers will each present their paper in person with a poster for five minutes.'}
 ];
 const PH=['Learn','Mentor','Build','Share'];
 const TOTAL=PROG[PROG.length-1].e,LAST=TOTAL-1;
